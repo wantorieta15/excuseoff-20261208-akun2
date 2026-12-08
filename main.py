@@ -7,8 +7,8 @@ MAKEFUN_OUTPUT_DIR (or /output as fallback).
 import os
 
 ENTRY = (
-    "The Redis cache didn't fail, it just decided 4 million sessions "
-    "were optional and evicted them during checkout. "
+    "The Redis cache didn't fail, it promoted 4 million sessions "
+    "to optional and evicted them mid-checkout. "
     "I stand by its confidence."
 )
 
